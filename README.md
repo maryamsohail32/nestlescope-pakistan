@@ -37,7 +37,7 @@ NestleScope is a full-stack AI brand intelligence dashboard that monitors and an
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/nestlescope-pakistan.git
+git clone https://github.com/maryamsohail32/nestlescope-pakistan.git
 cd nestlescope-pakistan
 ```
 
